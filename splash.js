@@ -21,12 +21,12 @@
   overlay.setAttribute('aria-hidden', 'true');
   overlay.innerHTML =
     '<canvas class="splash-canvas"></canvas>' +
-    '<div class="splash-hud splash-hud-top"><span>HOPFIELD NETWORK</span><span class="splash-status"></span></div>' +
+    '<div class="splash-hud splash-hud-top"><span>HOPFIELD NETWORK</span><span><span class="splash-status"></span><span class="splash-skip"></span></span></div>' +
     '<div class="splash-hud splash-hud-bottom">' +
       '<span class="splash-eq">E = −½ Σ<sub>ij</sub> w<sub>ij</sub> s<sub>i</sub> s<sub>j</sub></span>' +
       '<span class="splash-readout"></span>' +
       '<canvas class="splash-spark" width="120" height="28"></canvas>' +
-      '<span class="splash-skip"></span>' +
+      '<span class="splash-name">Shang Gao <em>(Gale)</em></span>' +
     '</div>';
   document.body.prepend(overlay);
   overlay.querySelector('.splash-status').textContent = text.status;
@@ -55,31 +55,61 @@
   sctx.scale(dpr, dpr);
 
   // Grid of units.
-  const cell = W < 700 ? 5 : 9;
+  const cell = W < 700 ? 5 : 7;
   const cols = Math.floor(W / cell), rows = Math.floor(H / cell);
   const N = cols * rows;
   const offX = (W - cols * cell) / 2, offY = (H - rows * cell) / 2;
 
-  // Memory pattern ξ: the name rasterised onto the grid (+1 inside letters, −1 elsewhere).
+  // Memory pattern ξ: a lateral-view brain rasterised onto the grid
+  // (+1 on tissue, −1 on background and inside sulci).
   const off = document.createElement('canvas');
   off.width = cols; off.height = rows;
   const octx = off.getContext('2d');
   octx.fillStyle = '#000'; octx.fillRect(0, 0, cols, rows);
-  octx.fillStyle = '#fff'; octx.textAlign = 'center'; octx.textBaseline = 'middle';
-  const twoLines = cols / rows < 1.1;
-  const font = size => `700 ${size}px Georgia, "Times New Roman", serif`;
-  if (twoLines) {
-    let size = rows * 0.24;
-    octx.font = font(size);
-    while (octx.measureText('Shang').width > cols * 0.82) { size *= 0.95; octx.font = font(size); }
-    octx.fillText('Shang', cols / 2, rows * 0.4);
-    octx.fillText('Gao', cols / 2, rows * 0.4 + size * 1.05);
-  } else {
-    let size = rows * 0.34;
-    octx.font = font(size);
-    while (octx.measureText('Shang Gao').width > cols * 0.8) { size *= 0.95; octx.font = font(size); }
-    octx.fillText('Shang Gao', cols / 2, rows * 0.47);
-  }
+  const boxW = Math.min(cols * 0.78, rows * 0.74 * 1.25);
+  const boxH = boxW / 1.25;
+  const bx = (cols - boxW) / 2, by = (rows - boxH) / 2 - rows * 0.02;
+  const P = (x, y) => [bx + x * boxW, by + y * boxH];
+  const path = pts => {
+    octx.beginPath(); octx.moveTo(...P(pts[0], pts[1]));
+    for (let k = 2; k < pts.length; k += 6) octx.bezierCurveTo(...P(pts[k], pts[k + 1]), ...P(pts[k + 2], pts[k + 3]), ...P(pts[k + 4], pts[k + 5]));
+  };
+  octx.fillStyle = '#fff';
+  // Brainstem.
+  path([0.59, 0.62, 0.60, 0.72, 0.61, 0.82, 0.62, 0.90, 0.645, 0.93, 0.675, 0.93, 0.69, 0.89, 0.69, 0.80, 0.70, 0.70, 0.71, 0.62]);
+  octx.closePath(); octx.fill();
+  // Cerebellum.
+  octx.beginPath(); octx.ellipse(...P(0.80, 0.75), boxW * 0.135, boxH * 0.12, -0.12, 0, Math.PI * 2); octx.fill();
+  // Cerebrum (frontal pole on the left).
+  path([0.03, 0.46,
+        0.00, 0.22, 0.18, 0.04, 0.42, 0.03,
+        0.62, 0.00, 0.86, 0.08, 0.95, 0.30,
+        1.00, 0.44, 0.97, 0.58, 0.88, 0.62,
+        0.78, 0.66, 0.68, 0.60, 0.58, 0.66,
+        0.46, 0.74, 0.30, 0.74, 0.22, 0.66,
+        0.16, 0.62, 0.06, 0.62, 0.03, 0.46]);
+  octx.closePath(); octx.fill();
+  // Sulci: carve dark grooves into the tissue.
+  octx.strokeStyle = '#000'; octx.lineCap = 'round'; octx.lineJoin = 'round';
+  const groove = (w, pts) => { octx.lineWidth = Math.max(1, boxW * w); path(pts); octx.stroke(); };
+  groove(0.016, [0.20, 0.52, 0.32, 0.47, 0.46, 0.44, 0.62, 0.40]);            // lateral (Sylvian) fissure
+  groove(0.014, [0.52, 0.04, 0.47, 0.16, 0.50, 0.26, 0.44, 0.40]);            // central sulcus
+  groove(0.010, [0.40, 0.06, 0.36, 0.16, 0.39, 0.26, 0.34, 0.38]);            // precentral
+  groove(0.010, [0.60, 0.05, 0.55, 0.17, 0.58, 0.27, 0.53, 0.38]);            // postcentral
+  groove(0.010, [0.10, 0.24, 0.17, 0.20, 0.24, 0.24, 0.31, 0.20]);            // superior frontal
+  groove(0.010, [0.08, 0.38, 0.15, 0.33, 0.22, 0.38, 0.30, 0.33]);            // inferior frontal
+  groove(0.010, [0.66, 0.18, 0.74, 0.14, 0.80, 0.22, 0.88, 0.20]);            // intraparietal
+  groove(0.010, [0.70, 0.34, 0.78, 0.30, 0.84, 0.40, 0.92, 0.40]);            // parieto-occipital
+  groove(0.010, [0.26, 0.60, 0.36, 0.56, 0.46, 0.60, 0.56, 0.55]);            // superior temporal
+  groove(0.013, [0.66, 0.635, 0.74, 0.60, 0.84, 0.66, 0.95, 0.60]);           // tentorium: cerebrum / cerebellum
+  groove(0.010, [0.14, 0.10, 0.20, 0.14, 0.26, 0.10, 0.33, 0.13]);            // frontal gyri
+  groove(0.010, [0.07, 0.30, 0.12, 0.27, 0.18, 0.31, 0.25, 0.28]);
+  groove(0.010, [0.66, 0.08, 0.70, 0.12, 0.74, 0.06, 0.80, 0.10]);            // parietal gyri
+  groove(0.010, [0.64, 0.26, 0.70, 0.24, 0.72, 0.30, 0.80, 0.29]);
+  groove(0.010, [0.84, 0.48, 0.88, 0.44, 0.92, 0.50, 0.96, 0.47]);            // occipital
+  groove(0.010, [0.32, 0.66, 0.40, 0.64, 0.46, 0.68, 0.54, 0.63]);            // inferior temporal
+  groove(0.008, [0.70, 0.72, 0.76, 0.69, 0.84, 0.71, 0.91, 0.72]);            // cerebellar folia
+  groove(0.008, [0.69, 0.77, 0.76, 0.75, 0.84, 0.77, 0.92, 0.77]);
   const pix = octx.getImageData(0, 0, cols, rows).data;
   const xi = new Int8Array(N);
   for (let i = 0; i < N; i++) xi[i] = pix[i * 4] > 110 ? 1 : -1;
@@ -107,11 +137,13 @@
   const energies = [];
   let start = null, phase = 'run', ended = false, raf = 0;
 
+  let lastStep = 0;
   function step(t) {
+    const dt = Math.min(t - lastStep, 200); lastStep = t;
     // Anneal β from below the critical point (β = 1) to deep in the ordered phase.
     const p = Math.min(t / RUN, 1);
     const beta = 0.5 + 4.5 * p * p * p;
-    const updates = Math.floor(N * 0.07);
+    const updates = Math.min(N, Math.floor(N * 0.07 * dt / 16.7));
     for (let k = 0; k < updates; k++) {
       if (cursor >= N) shuffle();
       const i = order[cursor++];
@@ -171,6 +203,7 @@
         overlapSum = N;
         drawHud();
         status.textContent = text.done;
+        overlay.classList.add('is-retrieved');
         phase = 'hold';
       }
       const settle = Math.min((t - RUN) / 350, 1);
