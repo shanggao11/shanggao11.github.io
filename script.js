@@ -7,7 +7,7 @@ const translations = {
     cvTitle: 'Curriculum vitae', cvLead: 'CMU, MIT, and now Caltech.', cvDateOne: 'Sep 2025–present', cvRoleOne: 'PhD student', cvPlaceOne: 'California Institute of Technology', cvDateTwo: '2023–2025', cvRoleTwo: 'Research Technician', cvPlaceTwo: 'Massachusetts Institute of Technology', cvDateThree: '2021–2023', cvRoleThree: 'Master’s degree', cvPlaceThree: 'Carnegie Mellon University · Neural computation research', cvNote: 'Full CV available upon request.',
     blogTitle: 'Blog', blogLead: 'Things I am still thinking through.', blogBody: 'Notes on neuroscience, physics, and questions that do not fit neatly into a paper.', blogCount: '00 / POSTS', blogEmptyTitle: 'No posts yet.', blogEmptyBody: 'I will put the first one here when it is ready.',
     lifeTitle: 'Personal life', lifeLead: 'What I read and think about away from the lab.', lifeBody: 'I enjoy physics, and I will use this space for other interests and bits of life as they come.', lifeInterestLabel: 'AN INTEREST BEYOND THE LAB', lifeInterestTitle: 'Physics', lifeInterestBody: 'I enjoy physics and the connections between physical and neural systems.',
-    contactLabel: 'Contact', contactTitle: 'Get in touch.', contactBody: 'For research questions or collaborations, you can reach me here.', emailLabel: 'EMAIL', emailValue: '[your academic email]', linksLabel: 'LINKS', linksValue: '[Google Scholar] · [GitHub] · [LinkedIn]', footerLine: 'Neural computation · Caltech', backToTop: 'Back to top ↑'
+    contactLabel: 'Contact', contactTitle: 'Get in touch.', contactBody: 'For research questions or collaborations, you can reach me here.', emailLabel: 'EMAIL', emailValue: '[your academic email]', linksLabel: 'LINKS', linksValue: '[Google Scholar] · [GitHub] · [LinkedIn]', footerLine: 'Neural computation · Caltech', backToTop: 'Back to top ↑', fieldHint: 'Spiking network · move or click to stimulate'
   },
   zh: {
     skip: '跳到正文', siteName: 'Shang Gao (Gale)', navHome: '首页', navAbout: '关于', navResearch: '研究', navCv: '经历', navBlog: '博客', navLife: '生活', navContact: '联系',
@@ -17,7 +17,7 @@ const translations = {
     cvTitle: '经历', cvLead: '从 CMU 到 MIT，现在在 Caltech。', cvDateOne: '2025.09—至今', cvRoleOne: '博士生', cvPlaceOne: '加州理工学院', cvDateTwo: '2023—2025', cvRoleTwo: '研究技术员', cvPlaceTwo: '麻省理工学院', cvDateThree: '2021—2023', cvRoleThree: '硕士研究生', cvPlaceThree: '卡内基梅隆大学 · 神经计算方向', cvNote: '完整简历稍后补充。',
     blogTitle: '随笔与记录', blogLead: '把还没想明白的事记下来。', blogBody: '这里会写研究中的疑问、读书时的旁枝末节，也会写一点物理。', blogCount: '暂无文章', blogEmptyTitle: '还没有文章。', blogEmptyBody: '第一篇写好就放在这里。',
     lifeTitle: '研究之外', lifeLead: '实验室之外，也有我喜欢琢磨的事。', lifeBody: '我喜欢物理，也想在这里慢慢记下研究之外的兴趣和日常。', lifeInterestLabel: '一个长期兴趣', lifeInterestTitle: '物理', lifeInterestBody: '我喜欢物理，也常常忍不住用物理的眼光回头看神经科学。',
-    contactLabel: '联系', contactTitle: '欢迎联系。', contactBody: '想交流研究或合作，可以从这里联系我。', emailLabel: '邮箱', emailValue: '[你的学术邮箱]', linksLabel: '其他链接', linksValue: '[Google Scholar] · [GitHub] · [LinkedIn]', footerLine: '神经计算 · 加州理工学院', backToTop: '回到顶部 ↑'
+    contactLabel: '联系', contactTitle: '欢迎联系。', contactBody: '想交流研究或合作，可以从这里联系我。', emailLabel: '邮箱', emailValue: '[你的学术邮箱]', linksLabel: '其他链接', linksValue: '[Google Scholar] · [GitHub] · [LinkedIn]', footerLine: '神经计算 · 加州理工学院', backToTop: '回到顶部 ↑', fieldHint: '脉冲神经网络 · 移动鼠标或点击来刺激它'
   }
 };
 
