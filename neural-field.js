@@ -9,7 +9,7 @@
   if (!canvas) return;
   const host = canvas.parentElement;
   const ctx = canvas.getContext('2d');
-  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]motion\b/.test(location.search);
+  const reduceMotion = false; // always animate, even with the OS reduce-motion setting
 
   const TAU = 320;          // membrane time constant (ms)
   const THRESH = 1;         // firing threshold
