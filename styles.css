@@ -39,3 +39,29 @@ html.splash-open{overflow:hidden}
 .field-toggle[aria-pressed="true"] .field-toggle-dot{background:transparent;box-shadow:inset 0 0 0 1px var(--muted)}
 .neural-field{transition:opacity .5s ease}.hero-stage.field-off .neural-field{opacity:0}.hero-stage.field-off .field-hint-text{display:none}
 @media(max-width:700px){.field-hint{justify-content:flex-start}}
+
+/* ---- Plain academic look: pure white, black text, Times New Roman ---- */
+:root{--bg:#fff;--paper:#fff;--ink:#000;--muted:#000;--line:#d9d9d9;--accent:#000;--accent-soft:#e6e6e6;--serif:"Times New Roman",Times,"Songti SC","STSong",serif}
+html[data-theme="dark"]{--bg:#000;--paper:#000;--ink:#fff;--muted:#fff;--line:#3a3a3a;--accent:#fff;--accent-soft:#333}
+body,button,a,.hero h1,h2,h3,.lead,.project h3,.blog-empty h3,.life-card h3,.contact-section h2,.blog-post strong,.section-heading h1,.section-heading h2,.wordmark,.hero-trail strong,.project-index,.article-shell h1,.article-deck,.splash-hud,.splash-eq,.splash-name,.splash-enter,.field-hint,.field-toggle{font-family:var(--serif)}
+body{-webkit-font-smoothing:auto}
+/* Headings and titles in bold, natural spacing (no squeezed letters). */
+.hero h1,.section-heading h1,.section-heading h2,.project h3,.blog-empty h3,.life-card h3,.contact-section h2,.blog-post strong,.article-shell h1,.article-body h2,.timeline-item h3,.hero-trail strong,.wordmark{font-weight:700;letter-spacing:0}
+.hero h1{letter-spacing:-.01em}
+.hero-name-alt{font-style:normal;font-weight:400;letter-spacing:0}
+.lead{letter-spacing:0}
+/* Small labels: plain bold text instead of spaced-out capitals. */
+.eyebrow,.section-number,.meta-label,.project-type,.hero-aside-label,.hero-trail span,.blog-count,.blog-post span{font-size:14px;font-weight:700;letter-spacing:0;text-transform:none}
+.desktop-nav a{font-size:16px;color:var(--ink)}
+.desktop-nav a:hover,.desktop-nav a[aria-current="page"],.footer-inner a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.language-switch,.theme-switch{font-size:15px}
+.hero-subtitle{font-size:18px;font-weight:700}
+.hero-intro,.section-content>p:not(.lead):not(.cv-note),.project p:last-child,.blog-empty p,.life-card p:last-child,.contact-section p{font-size:18px}
+.text-link{font-size:16px;font-weight:700}
+.timeline-item>span,.timeline-item h3{font-size:17px}
+.timeline-item p,.about-meta span:last-child,.contact-details,.cv-note{font-size:16px}
+.footer-inner{font-size:14px}
+.wordmark-dot{color:inherit}
+.splash-hud,.field-hint,.field-toggle{letter-spacing:0;text-transform:none;font-size:13px}
+.splash-hud-top span:first-child{letter-spacing:0;font-weight:700}
+.splash-enter{font-weight:700;box-shadow:none}
