@@ -22,25 +22,8 @@ const translations = {
 };
 
 const languageButton = document.querySelector('.language-switch');
-const themeButton = document.querySelector('.theme-switch');
 const year = document.querySelector('#year');
 year.textContent = new Date().getFullYear();
-
-function updateThemeButton(language) {
-  const isDark = document.documentElement.dataset.theme !== 'light';
-  document.querySelector('.theme-icon').textContent = isDark ? '☀' : '☾';
-  document.querySelector('.theme-label').textContent = isDark ? (language === 'zh' ? '浅色' : 'Light') : (language === 'zh' ? '深色' : 'Dark');
-  themeButton.setAttribute('aria-label', isDark ? (language === 'zh' ? '切换到浅色模式' : 'Switch to light theme') : (language === 'zh' ? '切换到深色模式' : 'Switch to dark theme'));
-  themeButton.setAttribute('aria-pressed', isDark);
-}
-
-function setTheme(theme) {
-  const selected = theme === 'dark' ? 'dark' : 'light';
-  document.documentElement.dataset.theme = selected;
-  document.querySelector('meta[name="theme-color"]').content = selected === 'light' ? '#ffffff' : '#121b1a';
-  updateThemeButton(document.documentElement.lang === 'zh-CN' ? 'zh' : 'en');
-  try { localStorage.setItem('academicSiteThemeV2', selected); } catch (error) { /* The switch still works if storage is unavailable. */ }
-}
 
 function setLanguage(language) {
   document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
@@ -51,13 +34,11 @@ function setLanguage(language) {
   languageButton.setAttribute('aria-pressed', language === 'zh');
   document.querySelector('.wordmark').setAttribute('aria-label', language === 'zh' ? '返回首页' : 'Home');
   document.querySelector('.desktop-nav').setAttribute('aria-label', language === 'zh' ? '主导航' : 'Main navigation');
-  updateThemeButton(language);
   try { localStorage.setItem('academicSiteLanguage', language); } catch (error) { /* The switch still works if storage is unavailable. */ }
 }
 
-themeButton.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
 languageButton.addEventListener('click', () => setLanguage(document.documentElement.lang === 'zh-CN' ? 'en' : 'zh'));
 let savedLanguage = 'en';
 try { savedLanguage = localStorage.getItem('academicSiteLanguage') || 'en'; } catch (error) { /* Use English when storage is unavailable. */ }
 setLanguage(savedLanguage === 'zh' ? 'zh' : 'en');
-setTheme(document.documentElement.dataset.theme);
+try { localStorage.removeItem('academicSiteThemeV2'); } catch (error) { /* ignore */ }

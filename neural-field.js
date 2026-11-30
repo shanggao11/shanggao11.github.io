@@ -32,7 +32,7 @@
 
   function readColors() {
     const css = getComputedStyle(host);
-    const dark = document.documentElement.dataset.theme === 'dark';
+    const dark = false;
     colors = {
       ink: css.getPropertyValue('--ink').trim(),
       accent: css.getPropertyValue('--accent').trim(),
@@ -214,7 +214,7 @@
   }).observe(host);
   document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
   new MutationObserver(() => { readColors(); labelToggle(); if (!running) draw(performance.now()); })
-    .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'lang'] });
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
   let resizeTimer;
   window.addEventListener('resize', () => {
