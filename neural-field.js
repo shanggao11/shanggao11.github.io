@@ -32,7 +32,7 @@
 
   function readColors() {
     const css = getComputedStyle(host);
-    const dark = true; // hero is always black
+    const dark = document.documentElement.dataset.theme === 'dark';
     colors = {
       ink: css.getPropertyValue('--ink').trim(),
       accent: css.getPropertyValue('--accent').trim(),

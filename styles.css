@@ -43,18 +43,17 @@ html.splash-open{overflow:hidden}
 /* ---- High-contrast look: black hero, heavy sans headings, mono body ---- */
 :root{--bg:#fff;--paper:#fff;--ink:#000;--muted:#333;--line:#000;--accent:#000;--accent-soft:#e6e6e6;--mono:"Roboto Mono","PingFang SC","Hiragino Sans GB",Menlo,monospace;--sans:"Roboto","PingFang SC","Hiragino Sans GB",Helvetica,Arial,sans-serif}
 html[data-theme="dark"]{--bg:#000;--paper:#000;--ink:#fff;--muted:#bdbdbd;--line:#fff;--accent:#fff;--accent-soft:#333}
-.hero-stage,.home .site-header,.splash,html.splash-pending::before{--bg:#000;--ink:#fff;--muted:#a8a8a8;--line:#3c3c3c;--accent:#fff;--accent-soft:#333}
+.hero-stage{--line:#e3e3e3}html[data-theme="dark"] .hero-stage{--line:#3c3c3c}html[data-theme="dark"]{--muted:#a8a8a8}
 body,button,a,.splash-hud,.splash-eq,.field-hint,.field-toggle,.lead,.article-deck,.splash-enter{font-family:var(--mono);font-weight:300}
 body{-webkit-font-smoothing:antialiased}
 .hero h1,.section-heading h1,.section-heading h2,.project h3,.blog-empty h3,.life-card h3,.contact-section h2,.blog-post strong,.article-shell h1,.article-body h2,.timeline-item h3,.hero-trail strong,.wordmark,.splash-name{font-family:var(--sans);font-weight:900;letter-spacing:0}
 strong,b{font-weight:700}
-.hero-stage{background:#000;color:#fff}
+.hero-stage{background:var(--bg);color:var(--ink)}
 .hero h1{letter-spacing:-.01em;line-height:1}
-.hero-name-alt{font-style:normal;font-weight:300;color:#fff;letter-spacing:0}
+.hero-name-alt{font-style:normal;font-weight:300;color:inherit;letter-spacing:0}
 .hero-subtitle{font-family:var(--sans);font-weight:700;font-size:18px}
-.hero-intro{color:#d6d6d6;font-size:15px;line-height:1.85;text-align:justify}
-.text-link{color:#fff;border-color:#fff;font-weight:500;font-size:14px}
-.home .site-header{background:#000;color:#fff;border-bottom-color:#000}
+.hero-intro{color:var(--muted);font-size:15px;line-height:1.85;text-align:justify}
+.text-link{color:var(--ink);border-color:var(--ink);font-weight:500;font-size:14px}
 .wordmark-dot{color:inherit}
 /* Numbered menu: "01 : Home | 02 : About ..." */
 .desktop-nav{counter-reset:nav;gap:0}
@@ -74,7 +73,6 @@ strong,b{font-weight:700}
 .project h3{font-size:clamp(22px,2.2vw,28px)}
 .project-index{font-family:var(--mono);font-weight:500}
 .timeline-item>span{font-weight:500;font-size:13px}
-.hero-trail,.hero-trail li{border-color:#3c3c3c}
 .hero-trail strong{font-size:19px}
 .splash-name{font-weight:900}
 .splash-hud,.field-hint,.field-toggle{letter-spacing:.02em;text-transform:none;font-size:12px}
