@@ -31,8 +31,8 @@
   try { enabled = localStorage.getItem(STORE_KEY) !== '1'; } catch (e) { /* default on */ }
 
   function readColors() {
-    const css = getComputedStyle(document.documentElement);
-    const dark = document.documentElement.dataset.theme === 'dark';
+    const css = getComputedStyle(host);
+    const dark = true; // hero is always black
     colors = {
       ink: css.getPropertyValue('--ink').trim(),
       accent: css.getPropertyValue('--accent').trim(),

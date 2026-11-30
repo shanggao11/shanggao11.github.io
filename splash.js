@@ -45,7 +45,7 @@
   const readout = overlay.querySelector('.splash-readout');
   const status = overlay.querySelector('.splash-status');
 
-  const css = getComputedStyle(root);
+  const css = getComputedStyle(overlay);
   const ink = css.getPropertyValue('--ink').trim() || '#17201e';
   const accent = css.getPropertyValue('--accent').trim() || '#315f60';
   const bg = css.getPropertyValue('--bg').trim() || '#ffffff';
