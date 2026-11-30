@@ -26,6 +26,9 @@
   let colors = {};
   let pointer = { x: -9999, y: -9999, active: false };
   let running = false, visible = true, last = 0, raf = 0;
+  const STORE_KEY = 'neuralFieldOff';
+  let enabled = true;
+  try { enabled = localStorage.getItem(STORE_KEY) !== '1'; } catch (e) { /* default on */ }
 
   function readColors() {
     const css = getComputedStyle(document.documentElement);
@@ -161,7 +164,7 @@
   }
 
   function start() {
-    if (running || reduceMotion || !visible || document.hidden) return;
+    if (running || reduceMotion || !enabled || !visible || document.hidden) return;
     running = true; last = 0; raf = requestAnimationFrame(frame);
   }
   function stop() { running = false; cancelAnimationFrame(raf); }
@@ -172,9 +175,33 @@
     pointer.active = pointer.x >= 0 && pointer.y >= 0 && pointer.x <= W && pointer.y <= H;
   }
 
+  // On/off switch for the background animation (remembered per browser).
+  const toggle = document.querySelector('.field-toggle');
+  function labelToggle() {
+    if (!toggle) return;
+    const zh = document.documentElement.lang === 'zh-CN';
+    toggle.querySelector('.field-toggle-label').textContent = enabled
+      ? (zh ? '关闭背景动画' : 'Turn off animation')
+      : (zh ? '开启背景动画' : 'Turn on animation');
+    toggle.setAttribute('aria-pressed', String(!enabled));
+  }
+  function setEnabled(on) {
+    enabled = on;
+    host.classList.toggle('field-off', !on);
+    try { localStorage.setItem(STORE_KEY, on ? '0' : '1'); } catch (e) { /* ignore */ }
+    if (on) start(); else { stop(); pointer.active = false; }
+    labelToggle();
+  }
+  if (toggle) {
+    toggle.addEventListener('pointerdown', e => e.stopPropagation());
+    toggle.addEventListener('click', () => setEnabled(!enabled));
+  }
+  host.classList.toggle('field-off', !enabled);
+
   host.addEventListener('pointermove', e => setPointer(e.clientX, e.clientY));
   host.addEventListener('pointerleave', () => { pointer.active = false; });
   host.addEventListener('pointerdown', e => {
+    if (!enabled) return;
     setPointer(e.clientX, e.clientY);
     const t = performance.now();
     neurons.forEach((n, i) => { if (Math.hypot(n.x - pointer.x, n.y - pointer.y) < STIM_R * 0.8) fire(i, t); });
@@ -186,8 +213,8 @@
     visible ? start() : stop();
   }).observe(host);
   document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
-  new MutationObserver(() => { readColors(); if (!running) draw(performance.now()); })
-    .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  new MutationObserver(() => { readColors(); labelToggle(); if (!running) draw(performance.now()); })
+    .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'lang'] });
 
   let resizeTimer;
   window.addEventListener('resize', () => {
@@ -196,6 +223,7 @@
   });
 
   readColors();
+  labelToggle();
   build();
   draw(performance.now());
   start();

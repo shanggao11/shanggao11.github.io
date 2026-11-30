@@ -24,3 +24,18 @@ html.splash-pending{overflow:hidden}html.splash-pending::before{content:"";posit
 @media(prefers-reduced-motion:reduce){.splash{transition-duration:.65s!important}.splash-status:after{animation-duration:1s!important}}
 .splash-skip{margin-left:18px;opacity:.7}.splash-name{margin-left:auto;font-family:Georgia,"Songti SC",serif;font-size:19px;letter-spacing:-.02em;color:var(--ink);opacity:.55;transition:opacity .5s,color .5s}.splash-name em{color:var(--accent)}.splash.is-retrieved .splash-name{opacity:1}
 @media(max-width:700px){.splash-skip{display:none}.splash-name{font-size:16px}}
+
+html.splash-open{overflow:hidden}
+.splash{cursor:default}.splash:not(.is-retrieved){cursor:pointer}
+.splash-enter{position:absolute;left:50%;bottom:76px;display:inline-flex;align-items:center;gap:12px;padding:14px 26px;border:1px solid var(--ink);border-radius:999px;background:var(--bg);color:var(--ink);font:500 16px/1.2 Georgia,"Songti SC",serif;letter-spacing:-.01em;cursor:pointer;opacity:0;transform:translate(-50%,10px);pointer-events:none;transition:opacity .6s ease .25s,transform .6s ease .25s,background .2s,color .2s,border-color .2s;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.splash.is-retrieved .splash-enter{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.splash-enter:hover,.splash-enter:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--bg);outline:none}
+.splash-enter-arrow{transition:transform .2s}.splash-enter:hover .splash-enter-arrow{transform:translateX(4px)}
+@media(max-width:700px){.splash-enter{bottom:84px;padding:12px 20px;font-size:15px;max-width:calc(100% - 32px);white-space:nowrap}}
+.field-hint{display:flex;justify-content:flex-end;align-items:center;gap:16px}
+.field-toggle{pointer-events:auto;display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;transition:color .2s,border-color .2s}
+.field-toggle:hover,.field-toggle:focus-visible{color:var(--ink);border-color:var(--ink);outline:none}
+.field-toggle-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.field-toggle[aria-pressed="true"] .field-toggle-dot{background:transparent;box-shadow:inset 0 0 0 1px var(--muted)}
+.neural-field{transition:opacity .5s ease}.hero-stage.field-off .neural-field{opacity:0}.hero-stage.field-off .field-hint-text{display:none}
+@media(max-width:700px){.field-hint{justify-content:flex-start}}

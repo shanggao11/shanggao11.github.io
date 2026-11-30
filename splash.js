@@ -2,23 +2,26 @@
  * Hopfield splash: a binary Hopfield network that stores the site owner's name
  * as a memory pattern and retrieves it from random noise via asynchronous
  * Glauber dynamics while the inverse temperature is annealed upward.
- * Shown once per browser session; click, key, scroll or touch skips it.
+ * Shown once per browser session. The retrieved pattern stays on screen until
+ * the visitor presses the Enter button; a click during retrieval fast-forwards.
  */
 (function () {
   const root = document.documentElement;
   if (!root.classList.contains('splash-pending')) return;
 
-  const finish = () => root.classList.remove('splash-pending');
+  const finish = () => root.classList.remove('splash-pending', 'splash-open');
+  root.classList.add('splash-open');
   let lang = 'en';
   try { lang = localStorage.getItem('academicSiteLanguage') === 'zh' ? 'zh' : 'en'; } catch (e) { /* default */ }
   const text = {
-    en: { status: 'retrieving memory', done: 'memory retrieved', skip: 'click to skip' },
-    zh: { status: '正在提取记忆', done: '记忆已提取', skip: '点击跳过' }
+    en: { status: 'retrieving memory', done: 'memory retrieved', skip: 'click to fast-forward', enter: 'Enter Shang Gao’s Personal Website' },
+    zh: { status: '正在提取记忆', done: '记忆已提取', skip: '点击快进', enter: '进入 Shang Gao 的个人网站' }
   }[lang];
 
   const overlay = document.createElement('div');
   overlay.className = 'splash';
-  overlay.setAttribute('aria-hidden', 'true');
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-label', 'Hopfield network intro');
   overlay.innerHTML =
     '<canvas class="splash-canvas"></canvas>' +
     '<div class="splash-hud splash-hud-top"><span>HOPFIELD NETWORK</span><span><span class="splash-status"></span><span class="splash-skip"></span></span></div>' +
@@ -27,10 +30,13 @@
       '<span class="splash-readout"></span>' +
       '<canvas class="splash-spark" width="120" height="28"></canvas>' +
       '<span class="splash-name">Shang Gao <em>(Gale)</em></span>' +
-    '</div>';
+    '</div>' +
+    '<button class="splash-enter" type="button"><span class="splash-enter-label"></span><span class="splash-enter-arrow" aria-hidden="true">→</span></button>';
   document.body.prepend(overlay);
   overlay.querySelector('.splash-status').textContent = text.status;
   overlay.querySelector('.splash-skip').textContent = text.skip;
+  const enterButton = overlay.querySelector('.splash-enter');
+  overlay.querySelector('.splash-enter-label').textContent = text.enter;
 
   const canvas = overlay.querySelector('.splash-canvas');
   const ctx = canvas.getContext('2d');
@@ -132,10 +138,10 @@
     cursor = 0;
   };
 
-  const RUN = 2300, HOLD = 700, FADE = 650;
+  const RUN = 2300, FADE = 650;
   const CUE = 0.05; // weak external field toward the stored memory (avoids the mirror state −ξ)
   const energies = [];
-  let start = null, phase = 'run', ended = false, raf = 0;
+  let start = null, phase = 'run', ended = false, raf = 0, skipTo = null;
 
   let lastStep = 0;
   function step(t) {
@@ -191,6 +197,7 @@
   function frame(now) {
     if (ended) return;
     if (start === null) start = now;
+    if (skipTo !== null) { start = now - Math.max(RUN, now - start); skipTo = null; }
     const t = now - start;
     if (t < RUN) {
       step(t);
@@ -204,11 +211,14 @@
         drawHud();
         status.textContent = text.done;
         overlay.classList.add('is-retrieved');
+        overlay.querySelector('.splash-skip').textContent = '';
         phase = 'hold';
+        setTimeout(() => { if (!ended) enterButton.focus({ preventScroll: true }); }, 400);
       }
       const settle = Math.min((t - RUN) / 350, 1);
       draw(t, settle);
-      if (t > RUN + HOLD) return dismiss();
+      // Once settled, the memory stays on screen; stop redrawing until the visitor enters.
+      if (settle >= 1) return;
     }
     raf = requestAnimationFrame(frame);
   }
@@ -220,10 +230,18 @@
     try { sessionStorage.setItem('hopfieldSplashSeen', '1'); } catch (e) { /* ignore */ }
     overlay.classList.add('is-leaving');
     finish();
-    ['click', 'keydown', 'wheel', 'touchstart'].forEach(ev => window.removeEventListener(ev, dismiss));
+    window.removeEventListener('keydown', onKey);
     setTimeout(() => overlay.remove(), FADE + 50);
   }
 
-  ['click', 'keydown', 'wheel', 'touchstart'].forEach(ev => window.addEventListener(ev, dismiss, { passive: true }));
+  // During retrieval a click (or any key) fast-forwards to the stored memory.
+  const fastForward = () => { if (phase === 'run') skipTo = true; };
+  const onKey = e => {
+    if (phase === 'run') return fastForward();
+    if (e.key === 'Enter' || e.key === 'Escape') { e.preventDefault(); dismiss(); }
+  };
+  overlay.addEventListener('click', e => { if (!enterButton.contains(e.target)) fastForward(); });
+  enterButton.addEventListener('click', e => { e.stopPropagation(); dismiss(); });
+  window.addEventListener('keydown', onKey);
   raf = requestAnimationFrame(frame);
 })();
