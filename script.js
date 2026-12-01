@@ -2,7 +2,7 @@ const translations = {
   en: {
     skip: 'Skip to content', siteName: 'Shang Gao (Gale)', navHome: 'Home', navAbout: 'About', navResearch: 'Research', navCv: 'CV', navBlog: 'Blog', navLife: 'Beyond research', navContact: 'Contact',
     heroEyebrow: 'CALTECH / NEUROSCIENCE', heroLineOne: 'Shang Gao', heroLineTwo: '(Gale)', heroSubtitle: 'PhD Student at Caltech',
-    heroIntro: 'How does the brain continually learn from the environment with so much noise, and be able to generalize, abstract and perform tasks? How do we have such cognitive flexibility that we can rapidly switch between tasks? When we are imagining or even dreaming, what is the communication between different brain regions? And how do we imagine things we have never seen? I approach all these questions from different levels, but mainly through computational analysis and modeling based on single-neuron recording data.',
+    heroIntro: 'How does the brain continually learn from the environment with so much noise, and be able to generalize, abstract and perform tasks? How do we have such cognitive flexibility that we can rapidly switch between tasks? When we are imagining or even dreaming, what is the communication between different brain regions? And how do we imagine things we have never seen? I approach all these questions at different levels, but mainly through computational analysis and modeling based on single-neuron recording data.',
     exploreResearch: 'Explore my research', heroAsideLabel: 'Research interests',
     heroTrailOne: 'Neural coding in visual cortex', heroTrailTwo: 'Dendritic computation', heroTrailThree: 'Cognitive flexibility', heroTrailFour: 'Imagination & memory',
 
@@ -14,7 +14,7 @@ const translations = {
     groupEarlier: 'Earlier work', groupRotations: 'PhD rotations · Caltech', groupDirections: 'Current directions', directionsBody: 'I recently joined the lab where I did my second and third rotations, and I am still shaping my direction. Task switching is one direction I am working on. Another potential idea is compression and abstraction: what computations let us compress natural experience into abstract concepts and internal world models that generalize to new situations from only a few samples?', groupLife: 'Interests', groupBlog: 'Notes',
     p1Type: 'CMU · Master’s research', p1Title: 'The neural code in primary visual cortex', p1Body: 'Used deep learning models to study the neural code in primary visual cortex (V1).',
     p2Type: 'MIT · Dendritic computation', p2Title: 'Different parts of a neuron, different computations', p2Body: 'Studied at a systems level how different parts of a neuron, such as apical and basal dendrites, contribute to different computations and information processing while mice view visual stimuli.',
-    p3Type: 'MIT · Collaborative project', p3Title: 'What are 3–5 Hz oscillations for?', p3Body: 'Studied at a systems level how visually evoked 3–5 Hz oscillations in the mouse visual cortex and thalamus contribute to visual perception, memory replay, and plasticity, from individual synapses level to neuronal populations level.',
+    p3Type: 'MIT · Collaborative project', p3Title: 'What are 3–5 Hz oscillations for?', p3Body: 'Studied at a systems level how visually evoked 3–5 Hz oscillations in the mouse visual cortex and thalamus contribute to visual perception, memory replay, and plasticity, from the individual synapse level to the neuronal population level.',
     p4Type: 'Rotation 1', p4Title: 'Concept-like units in a virtual agent', p4Body: 'Built an agent in a virtual environment to ask whether units resembling multimodal concept cells emerge.',
     p5Type: 'Rotation 2', p5Title: 'Reconfiguration and inertia in human task switching', p5Body: 'Analyzed large populations of single neurons in the human medial frontal cortex while neurosurgical patients performed instructed task switching. Task representations reconfigure on switch trials, and inertia in baseline task-context representations predicts upcoming switch costs, supporting both the reconfiguration and task-set inertia theories.',
     p6Type: 'Rotation 3', p6Title: 'Imagination: IT–hippocampus interaction', p6Body: 'Studying interaction and synchrony between inferotemporal cortex (IT) and the hippocampus during imagination.',
@@ -26,6 +26,7 @@ const translations = {
 
     blogTitle: 'Blog', blogLead: 'Things I am still thinking through.', blogBody: 'Notes on neuroscience, physics, and questions that do not fit neatly into a paper.', blogCount: '00 / POSTS', blogEmptyTitle: 'On the way.', blogEmptyBody: 'I will put the first one here when it is ready.',
     lifeTitle: 'Beyond research', lifeLead: 'Interests and notes from outside the lab.', lifeBody: 'I enjoy physics, and I will use this space for other interests, bits of life, and notes on questions I am still thinking through.', lifeInterestLabel: 'AN INTEREST BEYOND THE LAB', lifeInterestTitle: 'Physics', lifeInterestBody: 'I enjoy physics and the connections between physical and neural systems.',
+    lifeHikingLabel: 'OUTDOORS', lifeHikingTitle: 'Hiking', lifeHikingBody: 'I love hiking and spending time outdoors.', lifeMusicLabel: 'MUSIC', lifeMusicTitle: 'Singing & music', lifeMusicBody: 'I love singing and listening to music.',
     contactLabel: 'Contact', contactTitle: 'Get in touch.', contactBody: 'For research questions or collaborations, you can reach me here.', emailLabel: 'Email', linksLabel: 'LinkedIn',
     footerLine: 'Neural computation · Caltech', backToTop: 'Back to top ↑', fieldHint: 'Spiking network · move or click to stimulate'
   },
@@ -41,10 +42,10 @@ const translations = {
     positionLabel: '目前', positionValue: '博士生 · 加州理工学院', labLabel: '实验室 / 导师', interestsLabel: '研究兴趣', interestsValue: '神经编码 · 树突计算 · 认知灵活性 · 想象',
 
     researchTitle: '研究', researchIntro: '从视觉皮层的神经编码，到树突，再到认知。',
-    groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院', groupDirections: '目前的方向', directionsBody: '我刚加入第二、三次轮转所在的实验室，研究方向还在逐步确定。任务切换是我目前倾向的一条线；另一条是压缩与抽象：大脑通过怎样的计算，把自然经验压缩成抽象概念和内部世界模型，并且往往只需很少的样本，就能把它们泛化到新的情境中？', groupLife: '兴趣', groupBlog: '随笔',
+    groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院', groupDirections: '目前的方向', directionsBody: '我最近加入了第二、三次轮转所在的实验室，研究方向还在慢慢成形。任务切换是我正在做的一个方向；另一个可能的想法是压缩与抽象：我们靠怎样的计算，把自然经验压缩成抽象的概念和内部世界模型，并且只用很少的样本，就能泛化到新的情境里？', groupLife: '兴趣', groupBlog: '随笔',
     p1Type: 'CMU · 硕士研究', p1Title: '初级视觉皮层的神经编码', p1Body: '用深度学习模型研究初级视觉皮层（V1）的神经编码。',
     p2Type: 'MIT · 树突计算', p2Title: '神经元的不同部分，不同的计算', p2Body: '在小鼠观看视觉刺激时，从系统层面研究神经元的不同部分（如顶树突与基树突）如何参与不同的计算与信息处理。',
-    p3Type: 'MIT · 合作研究', p3Title: '3–5 Hz 振荡有什么用？', p3Body: '3–5 Hz 振荡是小鼠皮层中普遍存在、可被视觉刺激诱发的节律，但它的功能仍不清楚；我们用硅探针和 iGluSnFR3 在视觉皮层和丘脑中记录，从单个树突棘到群体尺度，比较图像立即诱发的神经集群（<150 ms）与之后的振荡（150 ms 以上），以检验这一节律反映的是知觉、记忆重放还是可塑性。',
+    p3Type: 'MIT · 合作研究', p3Title: '3–5 Hz 振荡有什么用？', p3Body: '从系统层面研究小鼠视觉皮层和丘脑中由视觉诱发的 3–5 Hz 振荡，如何参与视觉知觉、记忆重放和可塑性，尺度从单个突触一直到神经元群体。',
     p4Type: '轮转 1', p4Title: '虚拟智能体中的类概念单元', p4Body: '在虚拟环境中构建智能体，探究其中是否会出现类似多模态概念细胞的单元。',
     p5Type: '轮转 2', p5Title: '人类任务切换中的重构与惯性', p5Body: '在神经外科患者执行指令性任务切换时，分析内侧额叶皮层中大量单神经元的活动。任务表征在切换试次中发生重构，而基线任务情境表征中的惯性可以预测即将出现的切换代价，同时支持重构理论和任务集惯性理论。',
     p6Type: '轮转 3', p6Title: '想象：IT 与海马的交互', p6Body: '研究想象过程中下颞叶皮层（IT）与海马之间的交互与同步。',
@@ -56,6 +57,7 @@ const translations = {
 
     blogTitle: '随笔与记录', blogLead: '把还没想明白的事记下来。', blogBody: '这里会写研究中的疑问、读书时的旁枝末节，也会写一点物理。', blogCount: '暂无文章', blogEmptyTitle: '在路上。', blogEmptyBody: '第一篇写好就放在这里。',
     lifeTitle: '研究之外', lifeLead: '实验室之外的兴趣与随笔。', lifeBody: '我喜欢物理，也想在这里慢慢记下研究之外的兴趣、日常，以及还没想明白的问题。', lifeInterestLabel: '一个长期兴趣', lifeInterestTitle: '物理', lifeInterestBody: '我喜欢物理，也常常忍不住用物理的眼光回头看神经科学。',
+    lifeHikingLabel: '户外', lifeHikingTitle: '徒步', lifeHikingBody: '喜欢徒步，也喜欢待在户外。', lifeMusicLabel: '音乐', lifeMusicTitle: '唱歌与音乐', lifeMusicBody: '喜欢唱歌，也喜欢听音乐。',
     contactLabel: '联系', contactTitle: '欢迎联系。', contactBody: '想交流研究或合作，可以从这里联系我。', emailLabel: '邮箱', linksLabel: 'LinkedIn',
     footerLine: '神经计算 · 加州理工学院', backToTop: '回到顶部 ↑', fieldHint: '脉冲神经网络 · 移动鼠标或点击来刺激它'
   }
