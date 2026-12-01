@@ -8,7 +8,7 @@ const translations = {
 
     aboutTitle: 'About', aboutLead: 'I use computational models and data analysis tools, combined with intracranial recording techniques, to study how the brain compresses, learns, and generalizes information from noisy environments, and how the brain acts as an internal generative model of the world.',
     aboutBody: 'I am a PhD student in Computation & Neural Systems at Caltech, where I began in September 2025. During my master’s in Biomedical Engineering at CMU, I used deep learning models to study the neural code in primary visual cortex. I then worked as a research technician at MIT, studying how different parts of a neuron contribute to different computations and information processing, and the function of a 3–5 Hz rhythm in mouse visual cortex.',
-    positionLabel: 'Current position', positionValue: 'PhD student · Caltech', labLabel: 'Lab / advisor', interestsLabel: 'Interests', interestsValue: 'Neural coding · Dendritic computation · Cognitive flexibility · Imagination',
+    positionLabel: 'Current position', positionValue: 'PhD student · Caltech', labLabel: 'Lab', interestsLabel: 'Interests', interestsValue: 'Neural coding · Dendritic computation · Cognitive flexibility · Imagination',
 
     researchTitle: 'Research', researchIntro: 'From the neural code in visual cortex, to dendrites, to cognition.',
     groupEarlier: 'Earlier work', groupRotations: 'PhD rotations · Caltech', groupDirections: 'Current directions', directionsBody: 'I recently joined the lab where I did my second and third rotations, and I am still shaping my direction. Task switching is one direction I am working on. Another potential idea is compression and abstraction: what computations let us compress natural experience into abstract concepts and internal world models that generalize to new situations from only a few samples?', groupLife: 'Interests', groupBlog: 'Notes',
@@ -39,7 +39,7 @@ const translations = {
 
     aboutTitle: '关于我', aboutLead: '我结合计算模型、数据分析工具与颅内记录技术，研究大脑如何从充满噪声的环境中压缩、学习并泛化信息，以及大脑如何作为一个关于世界的内部生成模型运作。',
     aboutBody: '2025 年 9 月，我来到加州理工学院攻读计算与神经系统（CNS）博士。在 CMU 读生物医学工程硕士期间，我用深度学习模型研究初级视觉皮层的神经编码；之后在 MIT 担任研究技术员，研究神经元的不同部分如何参与不同的计算与信息处理，以及小鼠视觉皮层中 3–5 Hz 节律的功能。',
-    positionLabel: '目前', positionValue: '博士生 · 加州理工学院', labLabel: '实验室 / 导师', interestsLabel: '研究兴趣', interestsValue: '神经编码 · 树突计算 · 认知灵活性 · 想象',
+    positionLabel: '目前', positionValue: '博士生 · 加州理工学院', labLabel: '实验室', interestsLabel: '研究兴趣', interestsValue: '神经编码 · 树突计算 · 认知灵活性 · 想象',
 
     researchTitle: '研究', researchIntro: '从视觉皮层的神经编码，到树突，再到认知。',
     groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院', groupDirections: '目前的方向', directionsBody: '我最近加入了第二、三次轮转所在的实验室，研究方向还在慢慢成形。任务切换是我正在做的一个方向；另一个可能的想法是压缩与抽象：我们靠怎样的计算，把自然经验压缩成抽象的概念和内部世界模型，并且只用很少的样本，就能泛化到新的情境里？', groupLife: '兴趣', groupBlog: '随笔',
