@@ -95,3 +95,5 @@ strong,b{font-weight:700}
 .about-meta{grid-template-columns:repeat(3,1fr)}
 @media(max-width:700px){.hero-trail{grid-template-columns:repeat(2,1fr)}.about-meta{grid-template-columns:1fr}.project{grid-template-columns:36px minmax(0,1fr)}}
 .contact-details .todo,.about-meta .todo{align-self:flex-start}
+.directions{padding:26px 0 8px}.directions p{max-width:760px;color:var(--muted);font-size:14px;line-height:1.9;margin:0}
+.project-group+.life-card{margin-left:0;border-top:0}.project-group+.blog-empty{margin-top:0;border-top:0}

@@ -1,6 +1,6 @@
 const translations = {
   en: {
-    skip: 'Skip to content', siteName: 'Shang Gao (Gale)', navHome: 'Home', navAbout: 'About', navResearch: 'Research', navCv: 'CV', navBlog: 'Blog', navLife: 'Life', navContact: 'Contact',
+    skip: 'Skip to content', siteName: 'Shang Gao (Gale)', navHome: 'Home', navAbout: 'About', navResearch: 'Research', navCv: 'CV', navBlog: 'Blog', navLife: 'Beyond research', navContact: 'Contact',
     heroEyebrow: 'CALTECH / NEUROSCIENCE', heroLineOne: 'Shang Gao', heroLineTwo: '(Gale)', heroSubtitle: 'PhD Student at Caltech',
     heroIntro: 'How does the brain continually learn from the environment with so much noise, and be able to generalize, abstract and perform tasks? How do we have such cognitive flexibility that we can rapidly switch between tasks? When we are imagining or even dreaming, what is the communication between different brain regions? And how do we imagine things we have never seen? I approach all these questions from different levels, but mainly through computational analysis and modeling based on single-neuron recording data.',
     exploreResearch: 'Explore my research', heroAsideLabel: 'Research interests',
@@ -11,7 +11,7 @@ const translations = {
     positionLabel: 'Current position', positionValue: 'PhD student · Caltech', labLabel: 'Lab / advisor', interestsLabel: 'Interests', interestsValue: 'Neural coding · Dendritic computation · Cognitive flexibility · Imagination',
 
     researchTitle: 'Research', researchIntro: 'From the neural code in visual cortex, to dendrites, to cognition.',
-    groupEarlier: 'Earlier work', groupRotations: 'PhD rotations · Caltech',
+    groupEarlier: 'Earlier work', groupRotations: 'PhD rotations · Caltech', groupDirections: 'Current directions', directionsBody: 'I recently joined the lab where I did my second and third rotations, and I am still shaping my direction. Task switching is one thread I am leaning toward. Another is compression and abstraction: what computations let us compress natural experience into abstract concepts and internal world models that generalize to new situations, often from only a few examples?', groupLife: 'Interests', groupBlog: 'Notes',
     p1Type: 'CMU · Master’s research', p1Title: 'The neural code in primary visual cortex', p1Body: 'Used deep learning models to study the neural code in primary visual cortex (V1).',
     p2Type: 'MIT · Dendritic computation', p2Title: 'Apical and basal dendrites in information processing', p2Body: 'Studied how apical and basal dendrites contribute to different information-processing streams while mice view visual stimuli.',
     p3Type: 'MIT · Collaborative project', p3Title: 'What are 3–5 Hz oscillations for?', p3Body: '3–5 Hz oscillations are a prevalent, visually evoked rhythm in mouse cortex whose function we still do not know, so we recorded from visual cortex and thalamus with silicon probes and iGluSnFR3, from single spines to populations, and compared the ensembles evoked immediately by images (<150 ms) with the later oscillations (150+ ms) to test whether this rhythm reflects perception, memory replay, or plasticity.',
@@ -25,12 +25,12 @@ const translations = {
     cvDateThree: '2021–2023', cvRoleThree: 'M.S. in Biomedical Engineering', cvPlaceThree: 'Carnegie Mellon University · Neural code in primary visual cortex', cvNote: 'Full CV available upon request.',
 
     blogTitle: 'Blog', blogLead: 'Things I am still thinking through.', blogBody: 'Notes on neuroscience, physics, and questions that do not fit neatly into a paper.', blogCount: '00 / POSTS', blogEmptyTitle: 'No posts yet.', blogEmptyBody: 'I will put the first one here when it is ready.',
-    lifeTitle: 'Personal life', lifeLead: 'What I read and think about away from the lab.', lifeBody: 'I enjoy physics, and I will use this space for other interests and bits of life as they come.', lifeInterestLabel: 'AN INTEREST BEYOND THE LAB', lifeInterestTitle: 'Physics', lifeInterestBody: 'I enjoy physics and the connections between physical and neural systems.',
+    lifeTitle: 'Beyond research', lifeLead: 'Interests and notes from outside the lab.', lifeBody: 'I enjoy physics, and I will use this space for other interests, bits of life, and notes on questions I am still thinking through.', lifeInterestLabel: 'AN INTEREST BEYOND THE LAB', lifeInterestTitle: 'Physics', lifeInterestBody: 'I enjoy physics and the connections between physical and neural systems.',
     contactLabel: 'Contact', contactTitle: 'Get in touch.', contactBody: 'For research questions or collaborations, you can reach me here.', emailLabel: 'Email', linksLabel: 'LinkedIn',
     footerLine: 'Neural computation · Caltech', backToTop: 'Back to top ↑', fieldHint: 'Spiking network · move or click to stimulate'
   },
   zh: {
-    skip: '跳到正文', siteName: 'Shang Gao (Gale)', navHome: '首页', navAbout: '关于', navResearch: '研究', navCv: '经历', navBlog: '博客', navLife: '生活', navContact: '联系',
+    skip: '跳到正文', siteName: 'Shang Gao (Gale)', navHome: '首页', navAbout: '关于', navResearch: '研究', navCv: '经历', navBlog: '博客', navLife: '研究之外', navContact: '联系',
     heroEyebrow: '加州理工学院 / 神经科学', heroLineOne: 'Shang Gao', heroLineTwo: '(Gale)', heroSubtitle: '加州理工学院博士生',
     heroIntro: '大脑如何在充满噪声的环境中持续学习，并做到泛化、抽象和完成任务？我们为什么拥有如此的认知灵活性，能在任务之间快速切换？当我们想象甚至做梦时，不同脑区之间在如何交流？我们又是如何想象从未见过的事物的？我从不同层面研究这些问题，但主要通过基于单神经元记录数据的计算分析与建模。',
     exploreResearch: '看看我的研究', heroAsideLabel: '研究兴趣',
@@ -41,7 +41,7 @@ const translations = {
     positionLabel: '目前', positionValue: '博士生 · 加州理工学院', labLabel: '实验室 / 导师', interestsLabel: '研究兴趣', interestsValue: '神经编码 · 树突计算 · 认知灵活性 · 想象',
 
     researchTitle: '研究', researchIntro: '从视觉皮层的神经编码，到树突，再到认知。',
-    groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院',
+    groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院', groupDirections: '目前的方向', directionsBody: '我刚加入第二、三次轮转所在的实验室，研究方向还在逐步确定。任务切换是我目前倾向的一条线；另一条是压缩与抽象：大脑通过怎样的计算，把自然经验压缩成抽象概念和内部世界模型，并且往往只需很少的样本，就能把它们泛化到新的情境中？', groupLife: '兴趣', groupBlog: '随笔',
     p1Type: 'CMU · 硕士研究', p1Title: '初级视觉皮层的神经编码', p1Body: '用深度学习模型研究初级视觉皮层（V1）的神经编码。',
     p2Type: 'MIT · 树突计算', p2Title: '顶树突、基树突与信息处理', p2Body: '在小鼠观看视觉刺激时，研究顶树突与基树突如何参与不同的信息处理通路。',
     p3Type: 'MIT · 合作研究', p3Title: '3–5 Hz 振荡有什么用？', p3Body: '3–5 Hz 振荡是小鼠皮层中普遍存在、可被视觉刺激诱发的节律，但它的功能仍不清楚；我们用硅探针和 iGluSnFR3 在视觉皮层和丘脑中记录，从单个树突棘到群体尺度，比较图像立即诱发的神经集群（<150 ms）与之后的振荡（150 ms 以上），以检验这一节律反映的是知觉、记忆重放还是可塑性。',
@@ -55,7 +55,7 @@ const translations = {
     cvDateThree: '2021—2023', cvRoleThree: '生物医学工程硕士', cvPlaceThree: '卡内基梅隆大学 · 初级视觉皮层的神经编码', cvNote: '完整简历可应要求提供。',
 
     blogTitle: '随笔与记录', blogLead: '把还没想明白的事记下来。', blogBody: '这里会写研究中的疑问、读书时的旁枝末节，也会写一点物理。', blogCount: '暂无文章', blogEmptyTitle: '还没有文章。', blogEmptyBody: '第一篇写好就放在这里。',
-    lifeTitle: '研究之外', lifeLead: '实验室之外，也有我喜欢琢磨的事。', lifeBody: '我喜欢物理，也想在这里慢慢记下研究之外的兴趣和日常。', lifeInterestLabel: '一个长期兴趣', lifeInterestTitle: '物理', lifeInterestBody: '我喜欢物理，也常常忍不住用物理的眼光回头看神经科学。',
+    lifeTitle: '研究之外', lifeLead: '实验室之外的兴趣与随笔。', lifeBody: '我喜欢物理，也想在这里慢慢记下研究之外的兴趣、日常，以及还没想明白的问题。', lifeInterestLabel: '一个长期兴趣', lifeInterestTitle: '物理', lifeInterestBody: '我喜欢物理，也常常忍不住用物理的眼光回头看神经科学。',
     contactLabel: '联系', contactTitle: '欢迎联系。', contactBody: '想交流研究或合作，可以从这里联系我。', emailLabel: '邮箱', linksLabel: 'LinkedIn',
     footerLine: '神经计算 · 加州理工学院', backToTop: '回到顶部 ↑', fieldHint: '脉冲神经网络 · 移动鼠标或点击来刺激它'
   }
