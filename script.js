@@ -31,14 +31,14 @@ const translations = {
     footerLine: 'Neural computation · Caltech', backToTop: 'Back to top ↑', fieldHint: 'Spiking network · move or click to stimulate'
   },
   zh: {
-    skip: '跳到正文', siteName: 'Shang Gao (Gale)', navHome: '首页', navAbout: '关于我', navResearch: '研究', navCv: '经历', navBlog: '博客', navLife: '研究之外', navContact: '联系',
+    skip: '跳到正文', siteName: 'Shang Gao (Gale)', navHome: '首页', navAbout: '关于我', navResearch: '研究', navCv: '经历', navBlog: '博客', navLife: '研究之外', navContact: '联系我',
     heroEyebrow: '加州理工学院 / 神经科学', heroLineOne: 'Shang Gao', heroLineTwo: '(Gale)', heroSubtitle: '加州理工学院博士生',
     heroIntro: '大脑如何在充满噪声的环境中持续学习，并做到泛化、抽象和完成任务？我们为什么拥有如此的认知灵活性，能在任务之间快速切换？当我们想象甚至做梦时，不同脑区之间在如何交流？我们又是如何想象从未见过的事物的？我从不同层面研究这些问题，但主要通过基于单神经元记录数据的计算分析与建模。',
-    exploreResearch: '看看我的研究', heroAsideLabel: '研究兴趣',
+    exploreResearch: '我的研究', heroAsideLabel: '研究兴趣',
     heroTrailOne: '视觉皮层的神经编码', heroTrailTwo: '树突计算', heroTrailThree: '认知灵活性', heroTrailFour: '想象与记忆',
 
-    aboutTitle: '关于我', aboutQuestionsLabel: '我在想的问题', aboutLead: '我结合计算模型、数据分析工具与颅内记录技术，研究大脑如何从充满噪声的环境中压缩、学习并泛化信息，以及大脑如何作为一个关于世界的内部生成模型运作。',
-    aboutBody: '2025 年 9 月，我来到加州理工学院攻读计算与神经系统（CNS）博士。在 CMU 读生物医学工程硕士期间，我用深度学习模型研究初级视觉皮层的神经编码；之后在 MIT 担任研究技术员，研究神经元的不同部分如何参与不同的计算与信息处理，以及小鼠视觉皮层中 3–5 Hz 节律的功能。',
+    aboutTitle: '关于我', aboutQuestionsLabel: '我思考的问题', aboutLead: '我结合计算模型、数据分析工具与颅内记录技术，研究大脑如何从充满噪声的环境中压缩、学习并泛化信息，以及大脑如何作为一个关于世界的内部生成模型运作。',
+    aboutBody: '2025 年 9 月，我来到加州理工学院攻读计算与神经系统 (CNS) 博士学位。此前，我在 CMU 读生物医学工程硕士期间，我用深度学习模型研究初级视觉皮层的神经编码；之后在 MIT 担任研究技术员，研究神经元的不同部分如何参与不同的计算与信息处理，以及小鼠视觉皮层中 3–5 Hz 节律的功能。',
     positionLabel: '目前', positionValue: '博士生 · 加州理工学院', labLabel: '实验室', interestsLabel: '研究兴趣', interestsValue: '神经编码 · 树突计算 · 认知灵活性 · 想象',
 
     researchTitle: '研究', researchIntro: '从视觉皮层的神经编码，到树突，再到认知。',
