@@ -85,3 +85,13 @@ strong,b{font-weight:700}
 @media(max-width:1000px){.desktop-nav a{padding:2px 8px}.desktop-nav{justify-content:flex-start;flex-wrap:wrap;row-gap:6px}}
 @media(max-width:1240px){.header-inner{flex-wrap:wrap;padding:14px 0;row-gap:10px}.desktop-nav{order:3;width:100%;margin-left:0;justify-content:flex-start;flex-wrap:wrap;row-gap:6px}.desktop-nav a:first-child{padding-left:0}.header-controls{margin-left:auto}}
 @media(max-width:700px){.hero-intro,.section-content>p,.project p,.blog-empty p,.life-card p,.contact-section p,.timeline-item p{text-align:left!important}}
+
+/* TODO placeholders: highlighted so they are easy to spot; remove the class once filled in. */
+.todo{background:#fff1a8;color:#000;padding:0 .3em;font-weight:500}
+.project-group{font-family:var(--sans);font-weight:900;font-size:20px;margin:56px 0 0;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.project-group+.project-list{border-top:0}
+.project{grid-template-columns:27% minmax(0,1fr)}
+.timeline-item p+p{margin-top:6px}
+.about-meta{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.hero-trail{grid-template-columns:repeat(2,1fr)}.about-meta{grid-template-columns:1fr}.project{grid-template-columns:36px minmax(0,1fr)}}
+.contact-details .todo,.about-meta .todo{align-self:flex-start}
