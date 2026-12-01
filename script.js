@@ -7,7 +7,7 @@ const translations = {
     heroTrailOne: 'Neural coding in visual cortex', heroTrailTwo: 'Dendritic computation', heroTrailThree: 'Cognitive flexibility', heroTrailFour: 'Imagination & memory',
 
     aboutTitle: 'About me', aboutQuestionsLabel: 'Questions I think about', aboutLead: 'I use computational models and data analysis tools, combined with intracranial recording techniques, to study how the brain compresses, learns, and generalizes information from noisy environments, and how the brain acts as an internal generative model of the world.',
-    aboutBody: 'I am a PhD student in Computation & Neural Systems at Caltech, where I began in September 2025. During my master’s in Biomedical Engineering at CMU, I used deep learning models to study the neural code in primary visual cortex. I then worked as a research technician at MIT, studying how different parts of a neuron contribute to different computations and information processing, and the function of a 3–5 Hz rhythm in mouse visual cortex.',
+    aboutBody: 'I am currently a PhD student in Computation & Neural Systems at Caltech, where I began in September 2025. During my master’s in Biomedical Engineering at CMU, I used deep learning models to study the neural code in primary visual cortex. I then worked as a research technician at MIT, studying how different parts of a neuron contribute to different computations and information processing, and the function of a 3–5 Hz rhythm in mouse visual cortex.',
     positionLabel: 'Current position', positionValue: 'PhD student · Caltech', labLabel: 'Lab', interestsLabel: 'Interests', interestsValue: 'Neural coding · Dendritic computation · Cognitive flexibility · Imagination',
 
     researchTitle: 'Research', researchIntro: 'From the neural code in visual cortex, to dendrites, to cognition.',
@@ -43,12 +43,6 @@ const translations = {
 
     researchTitle: '研究', researchIntro: '从视觉皮层的神经编码，到树突，再到认知。',
     groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院', groupDirections: '目前的方向', directionsBody: '我最近加入了第二、三次轮转所在的实验室，研究方向还在慢慢成形。任务切换是我正在做的一个方向；另一个可能的想法是压缩与抽象：我们靠怎样的计算，把自然经验压缩成抽象的概念和内部世界模型，并且只用很少的样本，就能泛化到新的情境里？', groupLife: '兴趣', groupBlog: '随笔',
-    p1Type: 'CMU · 硕士研究', p1Title: '初级视觉皮层的神经编码', p1Body: '用深度学习模型研究初级视觉皮层（V1）的神经编码。',
-    p2Type: 'MIT · 树突计算', p2Title: '神经元的不同部分，不同的计算', p2Body: '在小鼠观看视觉刺激时，从系统层面研究神经元的不同部分（如顶树突与基树突）如何参与不同的计算与信息处理。',
-    p3Type: 'MIT · 合作研究', p3Title: '3–5 Hz 振荡有什么用？', p3Body: '从系统层面研究小鼠视觉皮层和丘脑中由视觉诱发的 3–5 Hz 振荡，如何参与视觉知觉、记忆重放和可塑性，尺度从单个突触一直到神经元群体。',
-    p4Type: '轮转 1', p4Title: '虚拟智能体中的类概念单元', p4Body: '在虚拟环境中构建智能体，探究其中是否会出现类似多模态概念细胞的单元。',
-    p5Type: '轮转 2', p5Title: '人类任务切换中的重构与惯性', p5Body: '在神经外科患者执行指令性任务切换时，分析内侧额叶皮层中大量单神经元的活动。任务表征在切换试次中发生重构，而基线任务情境表征中的惯性可以预测即将出现的切换代价，同时支持重构理论和任务集惯性理论。',
-    p6Type: '轮转 3', p6Title: '想象：IT 与海马的交互', p6Body: '研究想象过程中下颞叶皮层（IT）与海马之间的交互与同步。',
 
     cvTitle: '经历', cvLead: '从 CMU 到 MIT，现在在 Caltech。',
     cvDateOne: '2025.09—至今', cvRoleOne: '博士生 · 计算与神经系统', cvPlaceOne: '加州理工学院', cvRotations: '轮转：虚拟智能体中的类概念单元 · 任务切换中的重构与惯性 · 想象中的同步',
