@@ -21,8 +21,8 @@ const translations = {
 
     cvTitle: 'Curriculum vitae', cvLead: 'CMU, MIT, and now Caltech.',
     cvDateOne: 'Sep 2025–present', cvRoleOne: 'PhD student, Computation & Neural Systems', cvPlaceOne: 'California Institute of Technology', cvRotations: 'Rotations: concept-like units in a virtual agent · reconfiguration and inertia in task switching · synchrony during imagination',
-    cvDateTwo: '2023–2025', cvRoleTwo: 'Research Technician', cvPlaceTwo: 'Massachusetts Institute of Technology · Dendritic computation: how different parts of a neuron contribute to different computations · 3–5 Hz oscillations',
-    cvDateThree: '2021–2023', cvRoleThree: 'M.S. in Biomedical Engineering', cvPlaceThree: 'Carnegie Mellon University · Neural code in primary visual cortex', cvNote: 'Full CV available upon request.',
+    cvDateTwo: '2023–2025', cvRoleTwo: 'Research Technician', cvPlaceTwo: 'Massachusetts Institute of Technology',
+    cvDateThree: '2021–2023', cvRoleThree: 'M.S. in Biomedical Engineering', cvPlaceThree: 'Carnegie Mellon University', cvNote: 'Full CV available upon request.',
 
     blogTitle: 'Blog', blogLead: 'Things I am still thinking through.', blogBody: 'Notes on neuroscience, physics, and questions that do not fit neatly into a paper.', blogCount: '00 / POSTS', blogEmptyTitle: 'On the way.', blogEmptyBody: 'I will put the first one here when it is ready.',
     lifeTitle: 'Beyond research', lifeLead: 'Interests and notes from outside the lab.', lifeBody: 'I enjoy physics, and I will use this space for other interests, bits of life, and notes on questions I am still thinking through.', lifeInterestLabel: 'AN INTEREST BEYOND THE LAB', lifeInterestTitle: 'Physics', lifeInterestBody: 'I enjoy physics and the connections between physical and neural systems.',
@@ -52,8 +52,8 @@ const translations = {
 
     cvTitle: '经历', cvLead: '从 CMU 到 MIT，现在在 Caltech。',
     cvDateOne: '2025.09—至今', cvRoleOne: '博士生 · 计算与神经系统', cvPlaceOne: '加州理工学院', cvRotations: '轮转：虚拟智能体中的类概念单元 · 任务切换中的重构与惯性 · 想象中的同步',
-    cvDateTwo: '2023—2025', cvRoleTwo: '研究技术员', cvPlaceTwo: '麻省理工学院 · 树突计算：神经元不同部分如何参与不同的计算 · 3–5 Hz 振荡',
-    cvDateThree: '2021—2023', cvRoleThree: '生物医学工程硕士', cvPlaceThree: '卡内基梅隆大学 · 初级视觉皮层的神经编码', cvNote: '完整简历可应要求提供。',
+    cvDateTwo: '2023—2025', cvRoleTwo: '研究技术员', cvPlaceTwo: '麻省理工学院',
+    cvDateThree: '2021—2023', cvRoleThree: '生物医学工程硕士', cvPlaceThree: '卡内基梅隆大学', cvNote: '完整简历可应要求提供。',
 
     blogTitle: '随笔与记录', blogLead: '把还没想明白的事记下来。', blogBody: '这里会写研究中的疑问、读书时的旁枝末节，也会写一点物理。', blogCount: '暂无文章', blogEmptyTitle: '在路上。', blogEmptyBody: '第一篇写好就放在这里。',
     lifeTitle: '研究之外', lifeLead: '实验室之外的兴趣与随笔。', lifeBody: '我喜欢物理，也想在这里慢慢记下研究之外的兴趣、日常，以及还没想明白的问题。', lifeInterestLabel: '一个长期兴趣', lifeInterestTitle: '物理', lifeInterestBody: '我喜欢物理，也常常忍不住用物理的眼光回头看神经科学。',
