@@ -43,6 +43,9 @@ const translations = {
 
     researchTitle: '研究', researchIntro: '从视觉皮层的神经编码，到树突，再到认知。',
     groupEarlier: '早期工作', groupRotations: '博士轮转 · 加州理工学院', groupDirections: '目前的方向', directionsBody: '我最近加入了第二、三次轮转所在的实验室，研究方向还在慢慢成形。任务切换是我正在做的一个方向；另一个可能的想法是压缩与抽象：我们靠怎样的计算，把自然经验压缩成抽象的概念和内部世界模型，并且只用很少的样本，就能泛化到新的情境里？', groupLife: '兴趣', groupBlog: '随笔',
+    p1Type: 'CMU · 硕士研究', p1Title: '初级视觉皮层的神经编码', p1Body: '用深度学习模型研究初级视觉皮层（V1）的神经编码。',
+    p2Type: 'MIT · 树突计算', p2Title: '神经元的不同部分，不同的计算', p2Body: '在小鼠观看视觉刺激时，从系统层面研究神经元的不同部分（如顶树突与基树突）如何参与不同的计算与信息处理。',
+    p3Type: 'MIT · 合作研究', p3Title: '3–5 Hz 振荡有什么用？', p3Body: '从系统层面研究小鼠视觉皮层和丘脑中由视觉诱发的 3–5 Hz 振荡，如何参与视觉知觉、记忆重放和可塑性，尺度从单个突触一直到神经元群体。',
 
     cvTitle: '经历', cvLead: '从 CMU 到 MIT，现在在 Caltech。',
     cvDateOne: '2025.09—至今', cvRoleOne: '博士生 · 计算与神经系统', cvPlaceOne: '加州理工学院', cvRotations: '轮转：虚拟智能体中的类概念单元 · 任务切换中的重构与惯性 · 想象中的同步',
